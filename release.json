@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "made": "2026-12-12T17:35:35.219Z",
+ "slots": [
+  "99ANa0dKaLVMRtixzUKn9V9RFflcblTr4WvOWbClztkPa+arIBPdqICU3UBkkz7EU8M2xtMfZ/Qa6Uz0",
+  "Aqco9TyJn5KtD+lX/XY/S7Mg6rtJwlKyAmtJALoX8g6OCbgMQa/pIqkMhwiyr1Vg0OaMUkvGVjAtqGJR",
+  "E2XvbYUB9/O7pCt50Z2OyqyDL/qqmQ0sXIdT9pVhh9voCO67YmztkZUtcmM5NtLO+MFKg5tsDIo9sqOr",
+  "EAZT79FnSBlmeHYqJ5XBgEuCFpVTKax8aWMi6bir+efNRLYrl0Y/UgTro5mHsfFZ0Dxpf8tBi2QeueA1",
+  "EjUS0b7y51ul3LYRx1nPeApnDVPI3oK+Fbl+0YdHwGOEtjEX0QrsdNqLotGEnQQh78Nm+JgiUR+Wvba/",
+  "Fdr2pH4pGEx+wlobXq2Ft68VdyruO1NMD+/l15SjHyyzwh142e07PNsCMf7Ei/UGhNlLiNlvbFp+hlhr",
+  "RNAiAILkHe3FVwq6oC7VQ1MgvBrE7ID1H3KWQBtDDdPECVAfHPLq5vd+unWu2qKRgPTc1wByqWX6+JQj",
+  "SvfGGFt8PSXz7stFrPbNUR5/UFC4WgFR74lI9cwwgVtWuyTCOvjcGxins8GzGML+Nd1e6eywJMQx5z0b",
+  "YU9ZY1bMZQFi9oSBPFHylzvaTXzSSggaulL3bajLLEvXTivyqNTDL1ZlPo40y+xqwj9PwpWaLO86+5ch",
+  "Z243mQ9SmQMadSJbXdBiHQfnKqo+PxQwiBkgCDDHV8PP/CKa9WQ1sq+MF9mZTnq+mcK5zbsj4XXlEVJP",
+  "Z56S60a7+RPbJUspGUTe2ia+H/CFlTHATHx1uINlZcoxfcA90FfHvsD8RTSr6y/mHEtR0KeiZOk40dds",
+  "b9+/U0gwyC1Z9DYVkhXkpUJfsHQZ02WbiiF/6XrkNAjfFSHFUIp+/kaEOb/7q9VIENK18SgdalTN5oiC",
+  "bI88SrtZp0F/1Z/L5jMuagTWtvRhBVavoBAegPlbNxGAALLxL66EndVVu6G1z3VBpc4ZKs4K6ly12xHh",
+  "dQsaoAiixbSo9tAV03DZyISIv+YKAdiJkU/O52diS1MYd6cPoh5vZnECy5XVzy8VltnIe42XAHwMSUfD",
+  "m/MemplmTW7/E1ak33JXjPHyQGtVwYaqSlj84HxPfBNGukrrGS64W8Q/uZYv8UwX+GoDqebJ3CRkZPHL",
+  "md+xVIb+cgukuyM+2GnoNUuHkAiEULuFCqLkT40ET60VYwNXO0ChG4BrjXDarQH3DA23cXApZig2q8Os",
+  "op2df8GIbhTX2/nVH/J+ciNNV2BLIXnMLY7iAhdhS0Kv3p0Jtt+6BErWT5T9hGl7o6VmbClvKCkWol1/",
+  "p4rJJhM7rqAHsjkiarSov19vyVgTrGZl8OwW+QJ+n7CpTJaGuHSv39p/v7C3yTUoPm5nZJ/yXAcdiA7a",
+  "qx0psuqpvbm1o7o/5SThXsQPcNib0cOLlOBzVDWiIPZImKd27+6h3JDaJQRpOZGeg78GecXSe1W/ekZg",
+  "rmF7a1jl4NjocmGPvuH6pCg3Zu6B9sQr+6JN8tt0mhBJMMCYqMRslo9PXzNoplvYukOaOP8mq3pWjEXL",
+  "zEvWKGHxvLlLvqeoF+rZxBpC/HRvFc9UXUpEkd1OoSH1/ihNyDITjDqFnED6r2Lk74KlJ7KtocqoixwS"
+ ],
+ "update": "yUT2eFtBeGzH80ge0vYAMryrmCBxDNcSIrtnxpxbntubSEmZ4eKXjv6fYOLbrsp4ZszTGFqilX6UU2F2",
+ "file": {
+  "os": "windows",
+  "name": "Solomon Setup 2.3.3.exe",
+  "type": "application/vnd.microsoft.portable-executable",
+  "size": 628400861,
+  "chunk": 33554432,
+  "count": 19,
+  "dir": "7e39b0699a/",
+  "version": "2.3.3"
+ },
+ "parts": {
+  "v": 1,
+  "pieces": 7741,
+  "stored": 627,
+  "bytes": 54377405
+ }
+}
